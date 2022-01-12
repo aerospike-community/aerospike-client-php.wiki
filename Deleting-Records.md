@@ -2,12 +2,14 @@
 
 Use these Aerospike PHP client methods to delete record and bin data from the Aerospike database:
 
-- [remove()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/aerospike_remove) &mdash; Remove the record at the specified key.
+- [remove()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/aerospike_remove.md) &mdash; Remove the record at the specified key.
 - [removeBin()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/aerospike_removebin.md) &mdash; Remove specified bins from a record.
+
   - Remove one bin from a record:
   ```php
 $key = $db->initKey("infosphere", "characters", 3);
 $db->removeBin($key, ["Alma Mater"]);
+
   ```
   - Remove a record completely:
   ```php
