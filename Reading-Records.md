@@ -42,9 +42,7 @@ $db->get($key_digest, $again);
 
 This example checks record existence by attempting to retrieve its metadata. 
 
-::: note
 `exists()` is a faster operation than `get()` because it only scans the record [Primary Index](https://docs.aerospike.com/architecture/primary-index). 
-:::
 
 ```php
 $status = $db->exists($key, $metadata);
