@@ -1,6 +1,6 @@
 # Record Structure
 
-[Aerospike stores data](/architecture/data-model) in namespaces (_databases_ in  RDBMS) that contain sets (_tables_) of records uniquely identified using a key hash (20-byte RIPEMD-160) digest. An in-memory primary index over these digest values allows fast access to records.
+[Aerospike stores data](https://docs.aerospike.com/architecture/data-model) in namespaces (_databases_ in  RDBMS) that contain sets (_tables_) of records uniquely identified using a key hash (20-byte RIPEMD-160) digest. An in-memory primary index over these digest values allows fast access to records.
 
 Records comprise one or more bins, which are named, strongly-typed containers that contain both atomic (string, integer, bytes) and complex (map, list) data types. Records also contain these metadata values to track version and expiration or *time-to-live* (TTL):
 
