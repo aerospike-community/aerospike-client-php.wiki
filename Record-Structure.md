@@ -56,5 +56,5 @@ array(3) {
   }
 }
 ```
-In this example, `$record["key"]["digest"]` is present and `$record["key"]["key"]` is NULL. `digest` is the unique identifier of the record, and the string or integer input hashed to produce it may or may not be stored with the record, depending on the option [Aerospike::OPT\_POLICY\_KEY](https://github.com/aerospike/aerospike-client-php/doc/policies.md).
+In this example, `$record["key"]["digest"]` is present and `$record["key"]["key"]` is NULL. `digest` is the unique identifier of the record, and the string or integer input hashed to produce it may or may not be stored with the record, depending on the option [Aerospike::OPT\_POLICY\_KEY](https://github.com/aerospike/aerospike-client-php/blob/master/doc/policies.md).
 
