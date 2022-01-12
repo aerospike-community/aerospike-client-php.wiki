@@ -4,7 +4,7 @@ Use the Aerospike PHP client _put_ methods to write record data in the Aerospike
 
 The Aerospike database is schemaless. New record bins are created when inserted. Write operations overwrite bins unless the default policy is modified.
 
-Aerospike [natively supports](/guide/data-types/overview) string, integer, byte (binary data), list (indexed array), and map (associative array) data types. To retain their type, other data types (such as boolean and object) are serialized on writes and de-serialized on reads.
+Aerospike [natively supports](https://github.com/guide/data-types/overview) string, integer, byte (binary data), list (indexed array), and map (associative array) data types. To retain their type, other data types (such as boolean and object) are serialized on writes and de-serialized on reads.
 
 The Aerospike PHP client write methods are:
 
