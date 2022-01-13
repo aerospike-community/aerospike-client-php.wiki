@@ -4,7 +4,7 @@ Use the Aerospike PHP client to manage errors.
 
 The Aerospike PHP client passes the [status code](https://github.com/aerospike/aerospike-client-c/blob/master/src/include/aerospike/as_status.h) that returns from the underlying C client. All non-zero status codes (`!== Aerospike::OK`) are errors.
 
-Status codes are constants of the [Aerospike class](https://github.com/aerospike/aerospike-client-php/blob/master/doc/aerospike.md).
+Status codes are constants of the [Aerospike class](https://github.com/aerospike/aerospike-client-php/blob/master/doc/phpdoc/aerospike.php#L81).
 
 ```php
 $status = $db->get($key, $record);
@@ -19,8 +19,8 @@ if ($status == Aerospike::OK) {
 
 Use these calls to determine the operation status of the most-recent client operation:
 
-- [error()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/aerospike_error.md)
-- [errorno()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/aerospike_errorno.md)
+- [error()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/phpdoc/aerospike.php#L288)
+- [errorno()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/phpdoc/aerospike.php#L296)
 
 ```php
 $db = new Aerospike($config);
