@@ -14,42 +14,18 @@ https://github.com/aerospike-community/php/wiki
    * [User-Defined Functions](https://docs.aerospike.com/client/php/usage/udf/overview)
        * [Apply UDF on Record](https://docs.aerospike.com/client/php/usage/udf/apply)
        * [Scan Applying a Record UDF](https://docs.aerospike.com/client/php/usage/udf/scan-apply)
-​
-
- * [Open Console](Open-Console)
- * [Multi Cluster View](Multi-Cluster-View)
- * [Select Nodes](Select-Nodes)
- * [Dashboard](Dashboard)
-   * [Node View](Node-View)
-   * [Namespace View](Namespace-View)
- * [Latency Charts](Latency-Charts)
- * Statistics
-   * [Node Stats](Node-Stats)
-   * [Namespace Stats](Namespace-Stats)
-   * [Secondary Index](SI-Stats)
- * [Jobs](Jobs)
- * [Namespace Definitions](Namespace-Definitions)
- * [UDF Definitions](UDF-Definitions)
- * [Alerts](Alerts)
-   * [Alert Activity](Alert-Activity)
-   * [Alert Emails](Alert-Emails)
- * [Refresh Interval](Refresh-Interval)
- * [Admin Console](Admin-Console)
-   * [Change Password](Change-Password)
-   * [Server Configuration](Server-Configuration)
-   * [XDR](XDR)
-   * [Info Commands](Info-Commands)
-   * [User Management](User-Management)
-   * [Role Management](Role-Management)
-   * [Cluster Backup](Cluster-Backup)
-   * [Cluster Restore](Cluster-Restore)
- * [Troubleshoot](Troubleshoot)
- * [Debug](Debug)
-​
+       * [Aggregate Records](https://docs.aerospike.com/client/php/usage/udf/aggregate)
+       * [Manage UDFs](https://docs.aerospike.com/client/php/usage/udf/manage)
+   * [PHP Client Query](https://docs.aerospike.com/client/php/usage/query/overview)
+       * [Query Records](https://docs.aerospike.com/client/php/usage/query/query_record)
+       * [Managing Indexes](https://docs.aerospike.com/client/php/usage/query/secondary-index-admin)
+   * [Scanning Records](https://docs.aerospike.com/client/php/usage/scan)
+   * [Error Handling](https://docs.aerospike.com/client/php/usage/error)
+   * [Aerospike Session Handler](https://docs.aerospike.com/client/php/usage/sessions) 
+ * [Examples](https://docs.aerospike.com/client/php/examples)
+ * [API Reference](API Reference)
+ 
 Collapse
-
-
-
 
 
 
