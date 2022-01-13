@@ -4,7 +4,7 @@
 
 Install the Aerospike PHP client package, which includes the extension, documentation, examples, and other resources.
 
-#### [Install PHP Client](/client/php/install)
+#### [Install PHP Client](https://docs.aerospike.com/client/php/install)
 
 ---
 
@@ -12,7 +12,7 @@ Install the Aerospike PHP client package, which includes the extension, document
 
 Install the Aerospike server.
 
-#### [Install Aerospike Server](https://aerospike.com/enterprise/download/server)
+#### [Install Aerospike Server](https://enterprise.aerospike.com/enterprise/download/server/5.7.0.9/)
 
 ---
 
@@ -20,7 +20,7 @@ Install the Aerospike server.
 
 Read the quick guide to using the client.
 
-#### [PHP Quick Guide](/client/php/usage/overview)
+#### [PHP Quick Guide](https://docs.aerospike.com/client/php/usage/overview)
 
 ---
 
@@ -28,7 +28,7 @@ Read the quick guide to using the client.
 
 Try the Aerospike PHP client examples in the *examples* directory. To show both the code and its result, run the scripts in annotated mode.
 
-#### [Run Example PHP Scripts](/client/php/examples)
+#### [Run Example PHP Scripts](https://docs.aerospike.com/client/php/examples)
 
 ---
 
