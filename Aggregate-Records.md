@@ -15,7 +15,7 @@ This statement uses the `COUNT()` aggregate function gets the count of users gro
 
 ## Aggregating Query Results with a Stream UDF
 
-Use the Aerospike PHP client [aggregate()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/aerospike_query.md) function to combine the query using a [Stream UDF](/guide/stream_udf).
+Use the Aerospike PHP client [aggregate()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/phpdoc/aerospike.php#L3395) function to combine the query using a [Stream UDF](/guide/stream_udf).
 
 1. Construct the following query:
 
