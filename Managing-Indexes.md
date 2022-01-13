@@ -6,8 +6,8 @@ The set primary index contains a unique hash digest of its records used for key-
 
 These admin methods manage secondary indexes:
 
-- [createIndex()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/aerospike_addindex.md)
-- [dropIndex()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/aerospike_dropindex.md)
+- [addIndex()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/phpdoc/aerospike.php#L3432)
+- [dropIndex()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/phpdoc/aerospike.php#L3453)
 
 ```php
 $status = $db->createIndex("test", "user", "email", Aerospike::INDEX_TYPE_STRING, "user_email_idx");
