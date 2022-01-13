@@ -1,11 +1,8 @@
 # Apply UDF on Record
 
-Use the Aerospike PHP client to apply a UDF on a record. Invoke the [apply()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/aerospike_apply.md) **Record UDF** to perform an operation on a single record. 
+Use the Aerospike PHP client to apply a UDF on a record. Invoke the [apply()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/phpdoc/aerospike.php#L3140) **Record UDF** to perform an operation on a single record. 
 
-
-:::note
 UDFs must register with the Aerospike server.
-:::
 
 Provide the following to apply a UDF on a record:
 
