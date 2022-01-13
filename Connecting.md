@@ -7,7 +7,7 @@ This describes the preferred Aerospike PHP client connection methods.
 
 The Aerospike PHP client is cluster-aware. The client learns cluster topology from any node connection and tracks cluster status.
 
-The Aerospike PHP client automatically shards data. See [Data Distribution](/architecture/data-distribution).
+The Aerospike PHP client automatically shards data. See [Data Distribution](https://docs.aerospike.com/architecture/data-distribution).
 
 The _Aerospike_ class constructor configuration must follow the format:
 
