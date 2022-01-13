@@ -1,18 +1,10 @@
-
-
-Search Aerospike
-
-
-
-1:07
-
 https://github.com/aerospike-community/php/wiki
 
 [PHP Client](Introduction-PHP Client)
 ​
 Getting Started
- * [Getting Started](/php/start)
- * [Installation](Installation)
+ * [Getting Started](https://docs.aerospike.com/client/php/start)
+ * [Installation](https://docs.aerospike.com/client/php/install)
 ​
 [Configure AMC](Configure-AMC)
 ​
