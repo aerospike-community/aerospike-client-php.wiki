@@ -32,4 +32,4 @@ $key = $db->initKey('test', 'demo', 'foo');
 $db->apply($key, "sample", "list_append", ["things", "!!!"]);
 ```
 
-See the [User-Defined Functions (UDF) Development Guide](/udf/udf_guide).
+Refer to the [User-Defined Functions (UDF) Development Guide](https://docs.aerospike.com/udf/udf_guide).
