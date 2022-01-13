@@ -1,6 +1,6 @@
 # Aggregate Records
 
-Use the Aerospike PHP client to aggregate query results of a [secondary index query](/client/php/usage/query/query_record).
+Use the Aerospike PHP client to aggregate query results of a [secondary index query](https://docs.aerospike.com/client/php/usage/query/query_record).
 
 For developers familiar with aggregate functions in SQL, the following statement counts rows from the database:
 
@@ -15,7 +15,7 @@ This statement uses the `COUNT()` aggregate function gets the count of users gro
 
 ## Aggregating Query Results with a Stream UDF
 
-Use the Aerospike PHP client [aggregate()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/phpdoc/aerospike.php#L3395) function to combine the query using a [Stream UDF](/guide/stream_udf).
+Use the Aerospike PHP client [aggregate()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/phpdoc/aerospike.php#L3395) function to combine the query using a [Stream UDF](https://docs.aerospike.com/guide/stream_udf).
 
 1. Construct the following query:
 
@@ -27,13 +27,13 @@ $status = $db->aggregate("test", "users", $where, "mymod", "group_count", ["firs
 if ($status == Aerospike::OK) {
     var_dump($names);
 } else {
-    echo "An error occured while running the AGGREGATE [{$db->errorno()}] ".$db->error();
+    echo "An error occurred while running the AGGREGATE [{$db->errorno()}] ".$db->error();
 }
 ```
 
-1. [Register the UDF](/client/php/usage/udf/manage) with the database. 
+1. [Register the UDF](https://docs.aerospike.com/client/php/usage/udf/manage) with the database. 
 
-  This example uses the *mymod* UDF module to the define `group_count()` [Stream UDF](/guide/stream_udf):
+  This example uses the *mymod* UDF module to the define `group_count()` [Stream UDF](https://docs.aerospike.com/guide/stream_udf):
 
 ```lua
 local function having_ge_threshold(bin_having, ge_threshold)
