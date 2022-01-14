@@ -20,4 +20,4 @@
    * [Error Handling](https://docs.aerospike.com/client/php/usage/error)
    * [Aerospike Session Handler](https://docs.aerospike.com/client/php/usage/sessions) 
  * [Examples](https://docs.aerospike.com/client/php/examples)
- * [API Reference](API Reference)
+ * [API Reference](https://github.com/aerospike/aerospike-client-php/blob/master/doc/README.md)
