@@ -2,12 +2,12 @@
 
 Use the Aerospike PHP client to build PHP applications to store and retrieve data from an Aerospike cluster.
 
-The Aerospike PHP client is built on top of the Aerospike C client, as an extension for PHP versions 7.0, or above.
+The Aerospike PHP client is built on top of the Aerospike C client, as an extension for PHP version 7.0, or above.
 
 
 ## Code
 
-This example connects to the Aerospike cluster, creates a key, creates the records and their bins, and reads the bin values.
+This example shows how a client connects to the Aerospike cluster, creates a key, records and their bins, and reads the bin values.
 
 ```php
 // The cluster can be located by just one host
