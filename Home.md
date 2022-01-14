@@ -45,7 +45,7 @@ At the top of the data model is the **namespace**. This container has one set of
 
 Bins are pairs of key-value data contained  in **records**. These concepts are similar to _columns_ of a _row_ in RDBMS. Aerospike is schemaless. You don't have to define bins in advance.
 
-Records are uniquely identified by their **key**, Sets have a primary index that contains the keys of all records in the set.
+Records are uniquely identified by their **key**. Sets have a primary index that contains the keys of all records in the set.
 
 ## Legacy PHP Client
 
