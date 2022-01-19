@@ -1,5 +1,4 @@
-[PHP Client](https://docs.aerospike.com/client/php)
-* [Getting Started](https://docs.aerospike.com/client/php/start)
+* [Getting Started](Home)
 * [Installation](https://docs.aerospike.com/client/php/install)
 * [Usage](https://docs.aerospike.com/client/php/usage/overview)
    * [Connecting](https://docs.aerospike.com/client/php/usage/connect)
