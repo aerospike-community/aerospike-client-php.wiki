@@ -1,5 +1,5 @@
 * [Getting Started](Home)
-* [Installation](https://docs.aerospike.com/client/php/install)
+* [Installation](Aerospike-Session-Handler)
 * [Usage](https://docs.aerospike.com/client/php/usage/overview)
    * [Connecting](https://docs.aerospike.com/client/php/usage/connect)
      * [Key-Value Store](https://docs.aerospike.com/client/php/usage/kvs/overview)
