@@ -1,6 +1,6 @@
 * [Getting Started](Home)
 * [Installation](Installation)
-* [Usage](https://docs.aerospike.com/client/php/usage/overview)
+* [Usage](overview)
    * [Connecting](https://docs.aerospike.com/client/php/usage/connect)
      * [Key-Value Store](https://docs.aerospike.com/client/php/usage/kvs/overview)
        * [Record Structure](https://docs.aerospike.com/client/php/usage/kvs/record-structure)
