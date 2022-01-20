@@ -12,7 +12,7 @@
        * [Scan Applying a Record UDF](Scan-Applying-a-Record-UDF)
        * [Aggregate Records](Aggregate-Records)
        * [Manage UDFs](Manage-UDFs)
-   * [PHP Client Query](overview)
+   * [PHP Client Query](PHP-Client-Query)
        * [Query Records](Query-Records)
        * [Managing Indexes](Managing-Indexes)
    * [Scanning Records](Scanning-Records)
