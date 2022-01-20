@@ -6,7 +6,7 @@ To halt record streams initiated by a scan or query, have the callback function 
 
 ## Creating a Scan
 
-The [scan](https://github.com/aerospike/aerospike-client-php/blob/master/doc/phpdoc/aerospike.php#L2681) method includes namespace and set parameters to identify the set to scan, a callback record handler, and projects a subset of named bins.
+The `scan` method includes namespace and set parameters to identify the set to scan, a callback record handler, and projects a subset of named bins.
 
 ```php
 $db->scan("infosphere", "characters", function ($record) {
