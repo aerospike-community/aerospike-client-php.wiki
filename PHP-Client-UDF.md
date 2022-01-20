@@ -4,7 +4,7 @@ Use the Aerospike PHP client to apply a UDF on a record.
 * [Apply UDF on Record](Apply-UDF-on-Record)
 #### Scan Applying a Record UDF
 Use the PHP client APIs to apply a UDF to each record in a set in the background. 
-* [Writing Records](Writing-Records)
+* [Scan Applying Record UDF](Scan-Applying-a-Record-UDF)
 #### Use the PHP client read methods to get data from the Aerospike database. 
 * [Reading Records](Reading-Records)
 #### Use PHP client methods to delete record and bin data from the Aerospike database.
