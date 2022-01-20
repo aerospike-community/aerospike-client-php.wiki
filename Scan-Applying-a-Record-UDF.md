@@ -2,9 +2,8 @@
 
 Use the following Aerospike PHP client APIs to apply a UDF to each record in a set in the background:
 
-- [scanApply()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/phpdoc/aerospike.php#L3187)
-- [scan()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/phpdoc/aerospike.php#L2681)
-
+- `scanApply()`
+- `scan()`
 
 UDFs must be registered with the Aerospike server.
 
