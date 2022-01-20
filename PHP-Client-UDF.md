@@ -5,17 +5,9 @@ Use the Aerospike PHP client to apply a UDF on a record.
 #### Scan Applying a Record UDF
 Use the PHP client APIs to apply a UDF to each record in a set in the background. 
 * [Scan Applying Record UDF](Scan-Applying-a-Record-UDF)
-#### Use the Aerospike PHP client to aggregate query results of a secondary index query. 
+#### Aggregate Records
+Use the Aerospike PHP client to aggregate query results of a secondary index query. 
 * [Aggregate Records](Aggregate-Records)
-#### Use PHP client methods to delete record and bin data from the Aerospike database.
-* [Deleting Records](Deleting-Records)
-
-
-
-https://docs.aerospike.com/client/php/usage/udf/apply
-
-https://docs.aerospike.com/client/php/usage/udf/scan-apply
-
-https://docs.aerospike.com/client/php/usage/udf/aggregate
-
-https://docs.aerospike.com/client/php/usage/udf/manage
+#### Manage UDFs
+Use the following Aerospike PHP client APIs to manage User-Defined Functions (UDFs) on the server.
+* [Manage UDFs](Manage-UDFs)
