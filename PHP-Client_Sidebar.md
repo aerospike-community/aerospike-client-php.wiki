@@ -2,7 +2,7 @@
 * [Installation](Installation)
 * [Usage](PHP-Client-Usage)
    * [Connecting](Connecting)
-     * [Key-Value Store](overview)
+     * [Key-Value Store](PHP-Client-Key-Value-Store)
        * [Record Structure](Record-Structure)
        * [Writing Records](Writing-Records)
        * [Reading Records](Reading-Records)
