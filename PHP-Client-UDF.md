@@ -1,10 +1,9 @@
 User-Defined Functions (UDFs) are written in the Lua programming language running inside the Aerospike database server. Use the Aerospike PHP client UDFs to extend the functionality and performance of the Aerospike database. Refer to these topics for implementation details:
 #### Apply UDF on Record
- Use the Aerospike PHP client to apply a UDF on a record.
-* [Record Structure](Record-Structure)
-#### The Aerospike PHP client record structure. 
-
-#### Use the PHP client put methods to write record data in the Aerospike database. 
+Use the Aerospike PHP client to apply a UDF on a record.
+* [Apply UDF on Record](Apply-UDF-on-Record)
+#### Scan Applying a Record UDF
+Use the PHP client APIs to apply a UDF to each record in a set in the background. 
 * [Writing Records](Writing-Records)
 #### Use the PHP client read methods to get data from the Aerospike database. 
 * [Reading Records](Reading-Records)
