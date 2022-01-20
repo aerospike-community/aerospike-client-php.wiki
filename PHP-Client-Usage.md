@@ -1,5 +1,5 @@
 
-https://docs.aerospike.com/client/php/usage/connect
+Connecting
 
 https://docs.aerospike.com/client/php/usage/kvs/overview
 
