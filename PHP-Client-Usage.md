@@ -9,11 +9,14 @@ This describes the preferred Aerospike PHP client connection methods.
 * [Reading Records](Reading-Records)
 * [Deleting Records](Deleting-Records)
 #### PHP Client UDF
+* [Apply UDF on Record](Applying-a-Record-UDF)
 * [Scan Applying Record UDF](Scan-Applying-a-Record-UDF)
-#### Aggregate Records
-Use the Aerospike PHP client to aggregate query results of a secondary index query. 
 * [Aggregate Records](Aggregate-Records)
-#### Manage UDFs
-Use the following Aerospike PHP client APIs to manage User-Defined Functions (UDFs) on the server.
 * [Manage UDFs](Manage-UDFs)
+#### Query
+* [Query Records] (Query-Records)
+* [Managing Indexes](Managing-Indexes)
+#### [Scanning Records](Scanning-Records)
+#### [Error Handling](Error-Handling)
+#### [Aerospike Session Handler](Aerospike-Session-Handler)
 
