@@ -1,6 +1,6 @@
 # Scanning Records
 
-Use the Aerospike PHP client to scan all records in a specified namespace and set, and return to the client a stream of all records. Each record in the stream passes to a callback function for processing.
+Use the Aerospike PHP client to scan all records in a specified namespace and set, and then return to the client a stream of all records. Each record in the stream passes to a callback function for processing.
 
 To halt record streams initiated by a scan or query, have the callback function return `false`.
 
