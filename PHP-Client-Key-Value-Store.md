@@ -5,7 +5,7 @@ The Aerospike PHP client record structure
 Use the PHP client put methods to write record data in the Aerospike database. 
 * [Writing Records](Writing-Records)
 Use the PHP client read methods to get data from the Aerospike database. 
-* [Reading Records](Record Structure)
+* [Reading Records](Reading-Records)
 Use PHP client methods to delete record and bin data from the Aerospike database.
 * [Deleting Records]
  
