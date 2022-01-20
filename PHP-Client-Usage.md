@@ -1,5 +1,4 @@
 # PHP Client Usage 
-Refer to these topics for details:
 #### Connecting
 This describes the preferred Aerospike PHP client connection methods.
 * [Connecting](Apply-UDF-on-Record)
@@ -14,9 +13,8 @@ This describes the preferred Aerospike PHP client connection methods.
 * [Aggregate Records](Aggregate-Records)
 * [Manage UDFs](Manage-UDFs)
 #### Query
-* [Query Records] (Query-Records)
+* [Query Records](Query-Records)
 * [Managing Indexes](Managing-Indexes)
 #### [Scanning Records](Scanning-Records)
 #### [Error Handling](Error-Handling)
 #### [Aerospike Session Handler](Aerospike-Session-Handler)
-
