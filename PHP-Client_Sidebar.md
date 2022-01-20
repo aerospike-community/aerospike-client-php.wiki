@@ -1,6 +1,6 @@
 * [Getting Started](Home)
 * [Installation](Installation)
-* [Usage](usage)
+* [Usage](Usage)
    * [Connecting](connect)
      * [Key-Value Store](overview)
        * [Record Structure](record-structure)
