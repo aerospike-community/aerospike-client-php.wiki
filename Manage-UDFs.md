@@ -2,10 +2,10 @@
 
 Use the following Aerospike PHP client APIs to manage User-Defined Functions (UDFs) on the server:
 
-- [register()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/phpdoc/aerospike.php#L2972)
-- [deregister()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/phpdoc/aerospike.php#L2992)
-- [listRegistered()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/phpdoc/aerospike.php#L3038)
-- [getRegistered()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/phpdoc/aerospike.php#L3085)
+- `register()`
+- `deregister()`
+- `listRegistered()`
+- `getRegistered()`
 
 ```php
 $status = $db->register('/path/to/my_udf.lua', 'my_udf');
