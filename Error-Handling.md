@@ -19,9 +19,8 @@ if ($status == Aerospike::OK) {
 
 Use these calls to determine the operation status of the most-recent client operation:
 
-- [error()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/phpdoc/aerospike.php#L288)
-- [errorno()](https://github.com/aerospike/aerospike-client-php/blob/master/doc/phpdoc/aerospike.php#L296)
-
+- `error()`
+- `errorno()`
 ```php
 $db = new Aerospike($config);
 if (!$db->isConnected()) {
