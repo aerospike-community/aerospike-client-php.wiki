@@ -51,4 +51,4 @@ Records are uniquely identified by their **key**. Sets have a primary index that
 
 If you are using PHP 5.x, refer to [Legacy PHP client](https://github.com/aerospike/aerospike-client-php5) that supports PHP 5.3, 5.4, 5.5, and 5.6.
 
-[GETTING STARTED](https://docs.aerospike.com/client/php/start)
+[Getting Started](Getting-Started)
