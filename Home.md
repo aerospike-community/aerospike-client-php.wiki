@@ -41,9 +41,10 @@ $db->close();
 
 ## Data Model
 
-At the top of the data model is the **namespace**. This container has one set of policy rules for all data. Namespace is similar to the _database_ concept in an RDBMS, only it is distributed across the cluster. A namespace is divided into **sets**, similar to RDBMS _tables_.
+At the top of the data model is the *namespace* container with one set of policy rules for all its data. This is similar to the _database_ concept in an RDBMS, only the Aerospike database distributes the data across the cluster. Namespaces are subdivided into *sets*, which are similar to RDBMS _tables_.
 
-Bins are pairs of key-value data contained  in **records**. These concepts are similar to _columns_ of a _row_ in RDBMS. Aerospike is schemaless. You don't have to define bins in advance.
+*Bins* store the record data. The data type of the bin is set by the value of the data it contains. Multiple bins and data types can be stored in a single record.
+Aerospike is schema-less. There is no need to define bins in advance.
 
 Records are uniquely identified by their **key**. Sets have a primary index that contains the keys of all records in the set.
 
